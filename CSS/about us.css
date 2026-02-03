@@ -1,0 +1,208 @@
+#abc {
+  width: 100%;
+  background: #fff;
+  color: white;
+ 
+}
+
+.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+  .float {
+    width: 100%;
+    float: left; 
+  }
+
+  .redbox {
+    background: #c71d0b;
+    color: aliceblue;
+    height: 50px;
+  }
+
+  .list {
+    display: inline-table;
+    padding: 10px;
+  }
+
+  .textdec {
+    color: white;
+    text-decoration: none;
+  }
+
+  .text {
+    display: inline-table;
+    padding: 20px;
+  }
+
+  .decor {
+    color: black;
+    text-decoration: none;
+  }
+
+  .para {
+    font-size: 20px;
+    color: black;
+  }
+
+  .margin {
+    width: 90%;
+    margin: auto;
+  }
+
+  .decor:hover {
+    color: red;
+  }
+
+  .last-btn:hover {
+    background: #000;
+    color: #fff;
+  }
+
+  .textdec:hover {
+    color: red;
+  }
+
+  .style {
+    color: white;
+    padding-right: 10px;
+	text-decoration:none;
+  }
+
+  .style:hover {
+    color: red;
+  }
+
+  .Bri {
+    text-decoration: none;
+    color: white;
+  }
+
+  .Bri:hover {
+    color: red;
+  }
+
+  .footer {
+    text-decoration: none;
+    color: white;
+  }
+
+  .footer:hover {
+    color: red;
+  }
+
+
+  #col {
+    color: black;
+    text-decoration: none;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    padding: 13px;
+  }
+
+  #col:hover {
+    color: white;
+    background-color: black;
+  }
+
+  .A {
+    width: 33.33%;
+    float: left;
+  }
+
+  .B {
+     position:relative;
+    float: left;
+    padding: 20px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px;
+  }
+
+  .C {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    border-width: 10px;
+    border-color: gray;
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+  }
+
+  .D {
+    padding-left: 20px;
+    padding-top: 20px;
+  }
+
+  .E {
+    margin: auto;
+    width: fit-content;
+  }
+  .F{
+      position:absolute;
+	  top:37px;
+	  right:16px;
+	  font-size:24px;
+      border-radius:50%;
+      background-color:red;
+      width:53px;
+      height:50px;
+      text-align:center;
+      line-height:50px;
+	  }
+	  .G
+      {
+ background-image:url('../Images/proccess-box-arrow.png'); 
+ background-repeat:no-repeat; 
+ width:100%;
+ float:left;
+ background-position:center;
+ background-size:110% 100%;
+ 
+  }
+    
+	.H 
+	{
+	 width:30%;
+	 float:left;
+	 border-right-width:1px;
+	 border-right-color:gray;
+	 border-right-style:solid;
+	 margin-top:30px;
+	 margin-bottom:30px;
+    }   
+    .I 
+	{
+	 font-size:25px;
+	 color:white;
+	 padding-left:90px;
+    }
+    .J	
+     {
+	  width:60%;
+	  float:right;
+	  padding-top:40px;
+     }
+	 .K
+     {
+     font-size:18px; 
+	 color:white;
+     }
+     .L 
+     {
+      font-size:20px;
+	  text-align:center;
+	  color:black;
+      }
+	  .M 
+	  {
+	  font-size:15px; 
+	  text-align:center;
+	   } 
+	  	   
