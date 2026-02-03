@@ -1,0 +1,33 @@
+<html>
+<head>
+<style>
+@keyframes myAnimation {
+  0%   {background-color:white;left:0px; top:0px;}
+  100% {background-color:white;left:180px; top:0px;}
+}
+
+p{    
+   display: flex;
+   justify-content: left;
+   align-items: left;
+}
+
+
+span {
+  width: 30px;
+  height: 30px;
+  background-color:white;
+  position: relative;
+  animation: myAnimation 5s linear 2s infinite alternate;
+  border-radius:50%;
+  display:inline-flex;
+}
+
+</style>
+</head>
+<body>
+<p style="font-size:25px; border:1px solid black; margin-right:1100px;padding-top:80px;padding-bottom:70px;padding-left:25px; background-color:black;color:white;"><span></span>hello world!</p>
+</body>
+</html>
+
+

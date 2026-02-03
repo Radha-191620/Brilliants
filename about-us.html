@@ -1,0 +1,496 @@
+<html>
+<head>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <title> MY PAGE </title> 
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js" integrity="sha512-v2CJ7UaYy4JwqLDIrZUI/4hqeoQieOmAZNXBeQyjo21dadnwR+8ZaIJVT8EE2iyI61OV8e6M8PP2/4hpQINQ/g==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script>
+   $(document).ready(function () {
+  var header = $('#abc');
+  var headerOffset = header.offset().top;
+  console.log(headerOffset);
+  $(window).on('scroll', function () {
+    console.log($(window).scrollTop());
+    if ($(window).scrollTop() > headerOffset) {
+      header.addClass('fixed');
+    } else {
+      header.removeClass('fixed');
+    }
+  });
+});
+</script>
+</head>
+<style>
+
+#abc {
+  width: 100%;
+  background: #fff;
+  color: white;
+ 
+}
+
+.fixed {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+  .float {
+    width: 100%;
+    float: left; 
+  }
+
+  .redbox {
+    background: #c71d0b;
+    color: aliceblue;
+    height: 50px;
+  }
+
+  .list {
+    display: inline-table;
+    padding: 10px;
+  }
+
+  .textdec {
+    color: white;
+    text-decoration: none;
+  }
+
+  .text {
+    display: inline-table;
+    padding: 20px;
+  }
+
+  .decor {
+    color: black;
+    text-decoration: none;
+  }
+
+  .para {
+    font-size: 20px;
+    color: black;
+  }
+
+  .margin {
+    width: 90%;
+    margin: auto;
+  }
+
+  .decor:hover {
+    color: red;
+  }
+
+  .last-btn:hover {
+    background: #000;
+    color: #fff;
+  }
+
+  .textdec:hover {
+    color: red;
+  }
+
+  .style {
+    color: white;
+    padding-right: 10px;
+	text-decoration:none;
+  }
+
+  .style:hover {
+    color: red;
+  }
+
+  .Bri {
+    text-decoration: none;
+    color: white;
+  }
+
+  .Bri:hover {
+    color: red;
+  }
+
+  .footer {
+    text-decoration: none;
+    color: white;
+  }
+
+  .footer:hover {
+    color: red;
+  }
+
+
+  #col {
+    color: black;
+    text-decoration: none;
+    border-style: solid;
+    border-color: black;
+    border-width: 1px;
+    padding: 13px;
+  }
+
+  #col:hover {
+    color: white;
+    background-color: black;
+  }
+
+  .A {
+    width: 33.33%;
+    float: left;
+  }
+
+  .B {
+     position:relative;
+    float: left;
+    padding: 20px;
+    border-radius: 50%;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px;
+  }
+
+  .C {
+    width: 50%;
+    float: left;
+    padding: 20px;
+    border-width: 10px;
+    border-color: gray;
+    border-style: solid;
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+  }
+
+  .D {
+    padding-left: 20px;
+    padding-top: 20px;
+  }
+
+  .E {
+    margin: auto;
+    width: fit-content;
+  }
+  .F{
+      position:absolute;
+	  top:37px;
+	  right:16px;
+	  font-size:24px;
+      border-radius:50%;
+      background-color:red;
+      width:53px;
+      height:50px;
+      text-align:center;
+      line-height:50px;
+	  }
+	  .G
+      {
+ background-image:url('IMAGES/proccess-box-arrow.png'); 
+ background-repeat:no-repeat; 
+ width:100%;
+ float:left;
+ background-position:center;
+ background-size:110% 100%;
+ 
+  }
+    
+	.H 
+	{
+	 width:30%;
+	 float:left;
+	 border-right-width:1px;
+	 border-right-color:gray;
+	 border-right-style:solid;
+	 margin-top:30px;
+	 margin-bottom:30px;
+    }   
+    .I 
+	{
+	 font-size:25px;
+	 color:white;
+	 padding-left:90px;
+    }
+    .J	
+     {
+	  width:60%;
+	  float:right;
+	  padding-top:40px;
+     }
+	 .K
+     {
+     font-size:18px; 
+	 color:white;
+     }
+     .L 
+     {
+      font-size:20px;
+	  text-align:center;
+	  color:black;
+      }
+	  .M 
+	  {
+	  font-size:15px; 
+	  text-align:center;
+	   } 
+	  	   
+</style>
+
+<body style="margin:0px;">
+  <div class="float">
+    <div style="width:30%; float:left;">
+      <div class="float redbox" style=" ">
+        <p style="text-align:center;"> Open Hours: Mon-Sat 9.00-19.00 </p>
+      </div>
+    </div>
+    <div style="width:70%; float:left;">
+      <div class="float" style=" background: #0b0c26; height:50px;">
+        <p style="text-align:right;">
+          <ol style="text-align:end; padding-right:46px; margin-top:-11px;">
+            <li class="list">
+              <a href="https://brilliantsweb.com/internship-program/" class="textdec">info@brilliantsweb.in</a>
+            </li>
+            <li class="list">
+              <a href="https://brilliantsweb.com/contact-us/" class="textdec">+91-9107333338 </a>
+            </li>
+            <li class="list">
+              <a href="https://www.instagram.com/brilliantsweb/" class="textdec"> <i class="fa-brands fa-instagram"></i> </a>
+            </li>
+            <li class="list">
+              <a href="https://x.com/brilliantsweb" class="textdec"> <i class="fa-brands fa-twitter"></i> </a>
+            </li>
+            <li class="list">
+              <a href="https://www.facebook.com/people/Brilliants-Web/100083179694244/?mibextid=sCpJLy" class="textdec"> <i class="fa-brands fa-facebook-f"></i> </a>
+            </li>
+            <li class="list">
+              <a href="https://in.linkedin.com/company/brilliantsweb-in" class="textdec"> <i class="fa-brands fa-linkedin"></i> </a>
+            </li>
+          </ol>
+        </p>
+      </div>
+    </div>
+  </div>
+  <div class="float" id="abc">
+    <div style="width:30%; float:left;">
+      <div class="float" style="height:100px;">
+        <div style="text-align:left; float:left; padding-left:80px;">
+          <img src="IMAGES/logo.png" width="150">
+        </div>
+      </div>
+    </div>
+    <div style="width:70%; float:left;">
+      <div class="float" style="height:100px;">
+        <div style=" float:left;">
+          <ol style="text-align:end; padding-left:260px;">
+            <li class="text">
+              <a href="index.html" class="decor"> HOME </a>
+            </li>
+            <li class="text">
+              <a href="about-us.html" class="decor"> ABOUT US </a>
+            </li>
+            <li class="text">
+              <a href="services.html" class="decor"> SERVICES </a>
+            </li>
+            <li class="text">
+              <a href="careers.html" class="decor"> CAREERS </a>
+            </li>
+            <li class="text">
+              <a href="contact-us.html" class="last-btn" id="col"> CONTACT NOW! </a>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="background-image:url('IMAGES/ttm-pagetitle-bg.jpg');width:100%; float:left; height:43%;">
+    <p style="font-size:38px; color:white; padding-left:110px; padding-top:70px;"> <B> About Us </B> </p>
+    <p style="font-size:15px; color:red; padding-left:110px; margin-top:-20px;">
+      <a href="https://brilliantsweb.in/index.html" class="style" > <i class="fa-regular fa-house"></i> Home </a> | About Us </p>
+  </div>
+  <div class="float" style="padding-top:100px; padding-bottom:100px;">
+    <div class="margin">
+      <div style="width:45%; float:left;">
+        <img src="IMAGES/single-img-ten.jpg" style="padding-right:30px; padding-bottom:20px;">
+      </div>
+      <div style="width:45%; float:right;">
+        <p style="font-size:15px; color:red;">  <B> About BrilliantsWeb </B> </p>
+        <p style="font-size:30px; color:black;"> <B> We Work With You To Address Your Most Critical Business Priorities </B> </p>
+        <p class="para"> BrilliantsWeb is a rapidly growing software solution company which aims at providing the best services in the IT
+          sector. To be in precise our success in this competitive environment depends on our ability to adapt ourselves
+          to the requirement of our esteemed clients where we deliver them the output in turn-around-time. Each client has
+          a set of distinctive requirement which requires a creative approach to meet the particular need. We have managed
+          to build a team of specialized professionals from various backgrounds who can deliver the output to a great extent
+          by maintaining high quality standards.
+        </p>
+      </div>
+      <div class="float">
+        <p class="para"> We at BrilliantsWeb provide the best Software solutions with high quality services. BrilliantsWeb is a fast growing
+          solution provider developed within short period of time. It has been involved in finding solutions for real time
+          work with which we can compete in the corporate world. The key to our success in this competitive and demanding
+          environment is our ability to adapt quickly, efficiently and practically in the field of information technology
+          and services.
+          <br>
+          <p class="para"> We are not only committed to justify the purpose of the product to the end users, but also ensure that our services
+            reach our esteemed clients after delivery also. As each professional will have a proven expertise, to carry out
+            quality of the task they have been assigned for. The growth of the company has already started with a handful
+            of talented professionals with vast experience in areas information technology, and who made an impression in
+            their respective domains to improve the process and deliverables.
+            <br>
+            <p class="para"> The main strength of BrilliantsWeb is that it works in flexible environment and as per client requirements, as
+              we believe that quality work is the prerequisite for every task.
+              <br>
+              <p class="para"> Innovation at BrilliantsWeb is practiced as passion.
+                <br>
+                <p class="para"> BrilliantsWeb follows the latest techniques and software.
+                  <br>
+                  <p class="para"> Meeting many IT challenges of our esteemed customers.
+                    <br>
+      </div>
+
+    </div>
+  </div>
+  <div style="background-image:url('IMAGES/row-bgimage-1.jpg'); background-repeat:no-repeat; width:100%; float:left; background-position:center;  background-size:cover;">
+    <div class="float"style="background-color:0b0c26; opacity:.87; padding-bottom:60px;">
+      <div class="float" style="margin-bottom:70px;">
+        <p style="font-size:15px; color:red; padding-left:580px; padding-top:100px;"> <B> WHY CHOOSE US </B> </P>
+        <p style="font-size:40px; color:white; padding-left:450px; margin-top:-10px;"> <B> We Creating Solution for </B>
+          <br>  <B> Your Organisation </B> </p>
+      </div>
+
+      <div class="float">
+        <div class="margin">
+          <div class="H">
+            <p class="I">  <i class="fa-solid fa-globe" style="color:red; font-size:40px;"> </i> <B> Our Missions </B>
+            </p>
+          </div>
+          <div class="J">
+            <p class="K"> Professional services by consistently exceeding their expectations and bringing the highest value to each relationship.
+              Consistently improve our deliverables organization.</p>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="float">
+        <div class="margin" style="border-top-width:1px; border-top-color:gray; border-top-style:solid;">
+          <div class="H">
+            <p class="I"> <i class="fa-solid fa-globe" style="color:red; font-size:40px;"> </i> <B> Our Visions </B>
+            </p>
+          </div>
+          <div class="J">
+            <p class="K"> our work allows our clients to innovatively provide products and services to people around the world safer, faster,
+              cleaner and more economically than ever before.</p>
+          </div>
+        </div>
+      </div>
+      <div class="float">
+        <div class="margin" style="border-top-width:1px; border-top-color:gray; border-top-style:solid;">
+          <div class="H">
+            <p class="I"> <i class="fa-solid fa-globe" style="color:red; font-size:40px;"> </i>  <B> Our Strategies </B>
+            </p>
+          </div>
+          <div class="J">
+            <p class="K"> A company is always looking to save money in a shrinking market, which plants should be closed, how much money
+              it will save them, how much it will cost etc. According this we plan our strategy.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div style="background-image:url('IMAGES/row-bgimage-3.png');background-repeat:no-repeat; width:100%; background-position:top; float:left; padding-bottom:80px;">
+    <p style="font-size:15px; color:red; padding-left:600px; padding-top:80px;"> <B> HOW IT WORK </B> </p>
+    <p style="font-size:30px; color:black; padding-left:500px; margin-top:-12px;"> <B> Three Simple Step To Start </B> </p>
+    <p style="font-size:30px; color:black;padding-left:555px; margin-top:-20px;">  <B> Working Process </B> </p>
+    <div class="float G">
+		<div class="margin">
+			<div class="A">
+				<div class="E">			
+					<div class="B">
+					    <div class="F"> 01
+						</div>
+						<div class="C">
+							<div class="D">
+								<p style="font-size:20px; color:black;"> Research Project </p>
+								<p style="font-size:15px; color:black;"> Find Sources, Evaluate
+								<br> Sources, establish a
+									<br> Working </p>
+							</div>
+						</div>
+					</div>
+				</div>
+			</div>
+			<div class="A" style="margin-top:80px;">
+          <div class="E">
+            <div class="B">	
+              <div class="F"> 02
+               </div>			  
+              <div class="C">
+                <div class="D">
+                  <p style="font-size:20px; color:black;"> Targeting </p>
+                  <p style="font-size:15px; color:black;"> Breaking a market into
+                    <br> Segments and Customers
+                    <br> whose desires </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="A">
+          <div class="E">
+            <div class="B">
+			   <div class="F"> 03
+			     </div>
+              <div class="C">
+                <div class="D">
+                  <p style="font-size:20px; color:black;"> Results </p>
+                  <p style="font-size:15px; color:black;"> Results are the specific
+                    <br> actions to prevent future
+                    <br> problems</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+	</div>
+   </div>
+   </div>
+	        <div class="float">
+          <div style="background-image:url('IMAGES/footer-bg-one.jpg'); background-repeat:no-repeat; width:100%;  padding-bottom:450px;">
+            <div class="float" style="padding-top:50px;">
+              <p style="text-align:center;">
+                <img src="IMAGES/footer-logo.png" width="200" height="100"> </p>
+            </div>
+            <div class="float" style="padding-bottom:60px; border-top:1px solid gray; border-bottom:1px solid gray;">
+              <div class="margin">
+                <div style="width:35.33%; float:left; border-right:1px solid gray; margin-top:40px;">
+                  <p class="L">
+                    <b> Our Address </b>
+                  </p>
+                  <p class="M"> Prosperity Square, D-185, Phase 8B, Industrial Area, Sector 74, Sahibzada Ajit Singh Nagar, Punjab 140308
+                  </p>
+                </div>
+                <div style="width:27.33%; float:left; border-right:1px solid gray; margin-top:40px;">
+                  <p class="L">
+                    <b> Talk To Expert </b>
+                  </p>
+                  <p class="M"> +91-9107333338
+                    <br> +91-9267333338 </p>
+                </div>
+                <div style="width:33.33%; float:left; padding-top:30px;">
+                  <p class="L">
+                    <b> Email Us </b>
+                  </p>
+                  <p class="M"> info@brilliantsweb.in
+                    <br> brilliantsweb2020@gmail </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="float" style="background-color:#0f1127;">
+          <p style="font-size:20px; text-align:center;color:white;"> Copyright © 2024
+            <a href="https://brilliantsweb.in/#" class="Bri"> Brilliants Web </a> . All Rights Reserved.</p>
+          <p style="font-size:20px; text-align:center;color:white; margin-top:-15px;">
+            <a href="index.html" class="footer"> Home </a> |
+            <a href="about-us.html" class="footer"> About Us </a> |
+            <a href="careers.html" class="footer"> Careers </a> |
+            <a href="contact-us.html" class="footer"> Contact Us </a>
+          </p>
+        </div>
+</body>
+</html>

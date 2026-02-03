@@ -1,0 +1,370 @@
+
+.inline
+{
+display:inline-table;
+padding:10px;
+}
+.textt
+{
+color:white;
+text-decoration:none;
+}
+.textt:hover
+{
+color:red;
+}
+.txt
+{
+color:black;
+text-decoration:none;
+}
+.txt:hover
+{
+color:red;
+}
+#col{
+color:black;
+ text-decoration:none; 
+ border-style:solid;
+ border-color:black; 
+ border-width:1px;
+ padding:13px;
+ }
+ #col:hover
+ {
+ color:white;
+ background-color:black;
+ }
+ #ol{
+ display:inline-table;
+ padding:20px; 
+ color:black;
+ }
+ .disply
+ {
+ display:inline-table;
+ padding:20px
+ }
+ #quick{
+ font-size:15px;
+ margin-left:30px;
+ background-color:red;
+ border:none;
+ color:white;
+ padding:10px 60px;
+ }
+ #quick:hover
+ {
+  color:white;
+ background-color:0b0c26
+  }
+  .margn
+  {
+  width:90%;
+   margin:auto;
+   }
+   .St
+   {
+   width:32.33%;
+   float:left;
+   background-color:white;
+   padding-top:50px;
+   margin-right:20px;
+   }
+   .so
+   {
+   width:30.33%;
+   float:left;
+   background-color:white;
+   padding-top:50px;
+   margin-right:20px;
+   }
+   .se
+   {
+   width:33.33%;
+   float:left;
+   background-color:white;
+   padding-top:50px;
+   }
+   .St:hover
+   {
+   margin-top:-40px;
+   }
+   .so:hover
+   {
+   margin-top:-40px;
+   }
+   .se:hover
+   {
+     margin-top:-40px;
+	 }
+ .Bri
+  {
+   text-decoration:none;
+   color:white;
+  }
+  .Bri:hover{
+   color:red;
+   }
+   .footer{
+   text-decoration:none;
+   color:white;
+   }
+   .footer:hover
+   {
+   color:red;
+   }
+  .width
+  {
+  width:100%; 
+  float:left;
+   } 
+   .font{
+    font-size:30px;
+	text-align:center;
+	}
+   .size
+   {
+     font:size:15px;
+	 }
+   	.P 
+    {
+     font-size:15px; 
+	 text-align:center;	
+	 } 
+     .M 
+   {
+    font-size:20px;
+	text-align:center; 
+	color:black;
+   }
+    .O 
+	{
+	 font-size:15px;
+	 color:white;
+	 }
+	  .WH 
+	  {
+	  font-size:30px;
+	  text-align:center;
+	  color:white;
+      }
+.float{
+	width:100%;
+	float:left;
+}
+.redbox{
+background:#c71d0b;
+ color:aliceblue;
+ height:50px;
+}
+.list{
+display:inline-table;
+padding:10px;
+}
+.textdec{
+color:white;
+text-decoration:none;
+}
+.text{
+display:inline-table;
+padding:20px;
+}
+.decor{
+color:black;
+text-decoration:none;
+}
+.decor:hover{
+color:red;
+}
+.last-btn:hover{
+	background: #000;
+	color: #fff;
+}
+.textdec:hover{
+ color:red;
+ }
+ .style
+ {
+ color:white;
+ padding-right:10px;
+ text-decoration:none;
+ }
+ .style:hover{
+ color:red;
+ }
+ #col{
+color:black;
+ text-decoration:none; 
+ border-style:solid;
+ border-color:black; 
+ border-width:1px;
+ padding:13px;
+ }
+ #col:hover
+ {
+ color:white;
+ background-color:black;
+ }
+ .margn
+  {
+ 
+  width:90%;
+   margin:auto;
+   }
+ .Bri
+  {
+   text-decoration:none;
+   color:white;
+  }
+  .Bri:hover{
+   color:red;
+   }
+   .footer{
+   text-decoration:none;
+   color:white;
+   }
+   .footer:hover
+   {
+   color:red;
+   }
+   
+   
+   .aaa
+   {
+   float:right;
+   padding-left:20px;
+   padding-right:20px;
+   padding-bottom:20px;
+   padding-top:70px;
+   border-width:1px;
+   border-color:gray;
+   border-style:solid;
+   }
+   
+   
+  .bbb
+  {
+  float:right;
+  padding-top:70px;
+  padding-left:20px;
+  padding-right:20px;
+  padding-bottom:20px;
+  border-left-color:gray;
+  border-left-style:solid;
+  border-left-width:1px;
+  border-right-color:gray;
+  border-right-style:solid;
+  border-right-width:1px;
+  border-bottom-color:gray;
+  border-bottom-style:solid;
+  border-bottom-width:1px;
+  }   
+   
+   
+   .ccc
+   {
+   float:right;
+   padding-top:70px;
+   padding-left:20px;
+   padding-right:20px;
+   padding-bottom:20px;
+   border-left-color:gray;
+   border-left-style:solid;
+   border-left-width:1px;
+   border-right-color:gray;
+   border-right-style:solid;
+   border-right-width:1px;
+   border-bottom-color:gray;
+   border-bottom-style:solid;
+   border-bottom-width:1px;
+   }
+    .R 
+	{
+	font-size:15px;
+	}
+	.S 
+	{
+	font-size:20px;
+	}
+    .T 
+	{
+	 width:30%; float:left;
+	 }
+	 .U 
+	 {
+	  width:70%; 
+	  float:left;
+	  }
+	  .V 
+	  {
+	  font-size:15px;
+	  text-align:center;
+	  }
+	  .W 
+	  {
+	  text-align:center;
+	  font-size:50px;
+	  color:red;
+	 }
+	 .X 
+	 {
+	  font-size:25px;
+	  color:black; 
+	  text-align:center;
+	  }
+	  .Y 
+	  {
+	   font-size:20px; 
+	   color:gray;
+	   }
+	   .Z 
+	   {
+	   font-size:20px;
+	   text-align:center;
+	   color:black;
+	   }
+	 
+      .H 
+	{
+	 width:30%;
+	 float:left;
+	 border-right-width:1px;
+	 border-right-color:gray;
+	 border-right-style:solid;
+	 margin-top:30px;
+	 margin-bottom:30px;
+    }   
+    .I 
+	{
+	 font-size:25px;
+	 color:white;
+	 padding-left:90px;
+    }
+    .J	
+     {
+	  width:60%;
+	  float:right;
+	  padding-top:40px;
+     }
+	 .K
+     {
+     font-size:18px; 
+	 color:white;
+     }
+     .L 
+     {
+      font-size:20px;
+	  text-align:center;
+	  color:black;
+      }
+	  .M 
+	  {
+	  font-size:15px; 
+	  text-align:center;
+	   }
+    .margin {
+    width: 90%;
+    margin: auto;
+  }
+ 	   

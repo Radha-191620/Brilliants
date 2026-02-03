@@ -1,0 +1,33 @@
+<html>
+<style>
+.box {
+	width:280px;
+	height:280px;
+	display:flex;
+	align-items:center;
+	justify-content:center;
+	font-family: "Inconsolata", monospace;
+	font-size: 28px;
+	border:1px solid #c39f76;
+	box-sizing:border-box;
+}
+
+@keyframes rotateText {
+ 0% {
+    transform: rotate(0deg);
+    }
+ 100% {
+    transform: rotate(360deg);	
+  }
+}
+
+.animated-text {
+  animation: rotateText 5s linear infinite;
+  animation-direction:forward;
+     }
+</style>
+<body>
+<div class="box"> 
+<p class="animated-text" style="text-align:center;">Hello World Hello</p> 
+</div>
+</html>
